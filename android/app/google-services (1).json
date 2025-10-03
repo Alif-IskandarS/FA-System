@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "399394651052",
+    "firebase_url": "https://attendaceapp-79fa5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "attendaceapp-79fa5",
+    "storage_bucket": "attendaceapp-79fa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399394651052:android:e6db6bca3140d931565809",
+        "android_client_info": {
+          "package_name": "com.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdqViwFzMZRmvoW_wP0wAt2Fsped4q-fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399394651052:android:73f7921444d8650d565809",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdqViwFzMZRmvoW_wP0wAt2Fsped4q-fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
